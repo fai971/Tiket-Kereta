@@ -1,0 +1,101 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: url('https://images.unsplash.com/photo-1504198453319-5ce911bafcde') no-repeat center;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+/* OVERLAY BIAR TIDAK TERLALU TERANG */
+.overlay {
+    background: rgba(0,0,0,0.5);
+    min-height: 100vh;
+}
+
+/* HEADER */
+.header {
+    padding: 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+    background: rgba(255,255,255,0.2);
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 420px;
+    margin: 20px auto;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.95);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    animation: fadeIn 0.5s ease;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {opacity:0; transform:translateY(20px);}
+    to {opacity:1; transform:translateY(0);}
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* DETAIL */
+.detail {
+    background: linear-gradient(135deg, #eef3ff, #dbe6ff);
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* INPUT */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* BUTTON */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #2c5aa0;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #1d3d73;
+}
+
+/* RESULT */
+.result {
+    margin-top: 15px;
+    padding: 12px;
+    background: #d4edda;
+    border-radius: 10px;
+    color: green;
+    text-align: center;
+}
